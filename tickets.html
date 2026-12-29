@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tickets · RIDDIMWORLD</title>
-  <meta name="description" content="Buy tickets for RIDDIMWORLD 2026 — Saturday 28 November, Riviera Beach Club, Melbourne. General Admission and VIP.">
+  <meta name="description" content="RIDDIMWORLD 2026 was held on Saturday 28 November at Riviera Beach Club, Melbourne. Ticket sales have closed.">
   <meta name="theme-color" content="#fb661d">
   <!-- Social share preview (absolute URLs — update if the site moves to its own domain) -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Tickets · RIDDIMWORLD">
-  <meta property="og:description" content="Buy tickets for RIDDIMWORLD 2026 — Saturday 28 November, Riviera Beach Club, Melbourne. General Admission and VIP.">
+  <meta property="og:description" content="RIDDIMWORLD 2026 was held on Saturday 28 November at Riviera Beach Club, Melbourne. Ticket sales have closed.">
   <meta property="og:url" content="https://riddimworld.com.au/tickets.html">
   <meta property="og:image" content="https://riddimworld.com.au/assets/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -28,7 +28,6 @@
         <a href="faq.html">FAQ</a>
       </div>
       <a href="index.html" class="logo mask" aria-label="RIDDIMWORLD home"></a>
-      <a href="tickets.html" class="btn nav-cta" aria-current="page">Tickets</a>
     </nav>
   </header>
 
@@ -44,12 +43,8 @@
           <span class="chip">Riviera Beach Club, Elwood</span>
           <span class="chip">18+</span>
         </div>
-        <div class="ticket-embed">
-          <!-- Megatix white-label checkout, embedded inline (the same page their pop-up widget loads) -->
-          <iframe id="megatix-frame" src="https://megatix.com.au/white-label/riddimworld2026"
-                  title="Buy RIDDIMWORLD 2026 tickets" allow="payment" allowpaymentrequest></iframe>
-        </div>
-        <p class="ticket-note">Trouble loading? <a href="https://megatix.com.au/white-label/riddimworld2026" target="_blank" rel="noopener">Open tickets in a new tab</a> · Ticket help: <a href="mailto:support@megatix.com.au">support@megatix.com.au</a></p>
+        <p class="ticket-note">RIDDIMWORLD 2026 has happened, so ticket sales are closed. Thanks to everyone who came through.</p>
+        <p class="ticket-note">Question about an order? <a href="mailto:support@megatix.com.au">support@megatix.com.au</a></p>
       </div>
     </section>
   </main>
@@ -65,7 +60,6 @@
         </div>
         <nav class="footer-nav" aria-label="Footer">
           <a href="index.html#lineup">Lineup</a>
-          <a href="tickets.html">Tickets</a>
           <a href="faq.html">FAQ</a>
         </nav>
       </div>
@@ -83,15 +77,5 @@
       <p class="footer-meta">RIDDIMWORLD © 2026 · 28 November 2026 · Riviera Beach Club, Elwood, Melbourne</p>
     </div>
   </footer>
-
-  <script>
-    // The Megatix page talks to its parent via postMessage (same protocol as their pop-up widget).
-    window.addEventListener("message", (e) => {
-      if (e.origin !== "https://megatix.com.au") return;
-      const frame = document.getElementById("megatix-frame");
-      if (e.data === "closed") frame.src = frame.src;                      // "close" inside checkout -> reset to ticket list
-      else if (e.data && e.data.href) window.location.href = e.data.href;  // e.g. order confirmation redirect
-    });
-  </script>
 </body>
 </html>
